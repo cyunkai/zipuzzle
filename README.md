@@ -21,6 +21,26 @@
 
 ---
 
+## 畫面預覽
+
+### 學生測驗端
+| 自由組字與課次測驗 | 答錯紅光差異筆畫比對 |
+| :---: | :---: |
+| ![自由組字與課次測驗](docs/screenshots/student-area.png) | ![答錯紅光差異筆畫比對](docs/screenshots/incorrect.png) |
+
+**答對自動歸位為教育部標準楷體與優等印章回饋**
+![答對自動歸位與印章回饋](docs/screenshots/correct.png)
+
+### 出題管理後台（`/admin`）
+| 題庫管理與課次篩選 | 批次匯入整課生字 |
+| :---: | :---: |
+| ![題庫管理與課次篩選](docs/screenshots/admin-area.png) | ![批次匯入整課生字](docs/screenshots/batch-add.png) |
+
+**視覺化筆畫分組與假部件即時對照編輯**
+![視覺化筆畫分組與假部件編輯](docs/screenshots/quiz-edit.png)
+
+---
+
 ## 快速開始（Windows Docker Desktop）
 
 本專案採單一容器部署（Express 後端同時提供靜態前端與 `/api` 服務），使用 **Windows Docker Desktop** 即可快速啟動。
