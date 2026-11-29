@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build outputs
+dist/
+client/dist/
+server/dist/
+*.tsbuildinfo
+
+# Local MOE stroke data & SQLite DB (mounted via Docker Volume)
+data/zh-stroke-data/
+data/db/
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Local personal notes & deployment scripts
+DEVELOPMENT.md
+scripts/*.ps1
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,23 @@
+services:
+  zipuzzle:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: zipuzzle
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3001}:${PORT:-3001}"
+    environment:
+      - NODE_ENV=production
+      - PORT=${PORT:-3001}
+      - BASE_PATH=${BASE_PATH:-}
+      - ADMIN_PIN=${ADMIN_PIN:-1234}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-2.5-flash}
+      - DB_PATH=/app/data/db/zipuzzle.db
+      - STROKE_DATA_DIR=/app/data/zh-stroke-data/json
+    volumes:
+      # Local MOE standard KaiTi stroke data (read-only)
+      - ./data/zh-stroke-data:/app/data/zh-stroke-data:ro
+      # Persistent SQLite database directory
+      - ./data/db:/app/data/db
